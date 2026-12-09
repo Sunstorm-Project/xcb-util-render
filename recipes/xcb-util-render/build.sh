@@ -1,7 +1,7 @@
 PKG_CODE="SSTxcbr"
 VERSION="0.3.10"
 URL="https://xorg.freedesktop.org/archive/individual/lib/xcb-util-renderutil-0.3.10.tar.xz"
-SHA256=""
+SHA256="3e15d4f0e22d8ddbfbb9f5d77db43eacd7a304029bf25a6166cc63caa96d04ba"
 
 build_xcb_util_render() {
     banner "Building: xcb-util-renderutil ${VERSION}"
